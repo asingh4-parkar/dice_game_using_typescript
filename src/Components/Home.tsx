@@ -14,7 +14,7 @@ function Home({start} : WelcomeProps){
         const interval = setInterval(() => {
             setCurrent((prev) => (prev + 1) % images.length);
         }, 1500);
-        return () => clearInterval(interval);
+            return () => clearInterval(interval);
     },[])
     return (
         <div className="flex items-center justify-center min-h-screen bg-gradient-to-br from-purple-400 via-orange-300 to-green-400">
